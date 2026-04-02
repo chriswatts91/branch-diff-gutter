@@ -1,11 +1,24 @@
-<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <id>com.github.chriswatts91.branchdiffgutter</id>
-    <name>branch-diff-gutter</name>
+    <name>BranchDiffGutter</name>
     <vendor>chriswatts91</vendor>
 
     <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.vcs</depends>
 
     <resource-bundle>messages.BranchDiffGutterBundle</resource-bundle>
 
+    <extensions defaultExtensionNs="com.intellij">
+        <editorFactoryListener
+                implementation="com.github.chriswatts91.branchdiffgutter.listeners.BranchDiffGutterListener"/>
+
+        <applicationService
+                serviceImplementation="com.github.chriswatts91.branchdiffgutter.settings.BranchDiffGutterSettings"/>
+
+        <applicationConfigurable
+                instance="com.github.chriswatts91.branchdiffgutter.settings.BranchDiffGutterConfigurable"
+                id="branchdiffgutter.settings"
+                displayName="Branch Diff Gutter"
+                groupId="tools"/>
+    </extensions>
 </idea-plugin>

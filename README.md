@@ -4,6 +4,11 @@
 [![Version](https://img.shields.io/jetbrains/plugin/v/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/MARKETPLACE_ID)
 
+<!-- Plugin description -->
+Highlights differences between the current working tree and a configurable base branch (e.g., main or master) directly 
+in the editor gutter
+<!-- Plugin description end -->
+
 
 ## Installation
 
